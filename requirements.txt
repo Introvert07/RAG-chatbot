@@ -1,0 +1,35 @@
+# Core LangChain ecosystem (NEW modular structure)
+langchain>=0.2.0
+langchain-core>=0.2.0
+langchain-community>=0.2.0
+langchain-text-splitters>=0.2.0
+
+# LLM Providers
+langchain-mistralai>=0.1.0
+langchain-huggingface>=0.0.3
+
+# HuggingFace + Embeddings
+transformers>=4.40.0
+huggingface_hub>=0.23.0
+sentence-transformers>=2.7.0
+
+# Vector Stores
+faiss-cpu>=1.7.4
+chromadb>=0.5.0
+
+# Document Loaders
+pypdf>=4.2.0
+unstructured>=0.14.0
+python-docx>=1.1.0
+
+# Backend / API
+fastapi>=0.111.0
+uvicorn>=0.30.0
+
+# Utilities
+python-dotenv>=1.0.1
+pydantic>=2.7.0
+
+# Data
+numpy>=1.26.0
+pandas>=2.2.0
